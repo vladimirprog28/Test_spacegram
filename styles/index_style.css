@@ -1,0 +1,92 @@
+header{
+    position: relative;
+    bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+    padding: 0 50px;
+    border: 2px solid;
+    border-radius: 0 0 20px 20px;
+    background-color: white;
+}
+
+#logo{
+    width: 20px;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #000;
+}
+.grid-container {
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    width: 100vw;
+    height: 100vh;
+}
+.square {
+    animation: color-shift var(--duration) var(--delay) infinite alternate;
+}
+@keyframes color-shift {
+    from { background-color: var(--color-from); }
+    to   { background-color: var(--color-to); }
+}
+
+.Aut{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 30vh 0;
+}
+.notAut{
+    height: 15vw;
+    width: 40vw;
+    max-width: 390px;
+    max-height: 150px;
+    min-height: 100px;
+    min-width: 250px;
+    border: 0px;
+    background-image: url('../images/index_images/button-1.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: 20px;
+    margin: 50px 0;
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    z-index: 3;
+    transition: 0.3s;
+}
+.notAut:hover{
+    background-image: url('../images/index_images/button-1.2.png');
+    transform: scale(0.9);
+}
+
+.withAut{
+    height: 15vw;
+    width: 40vw;
+    max-width: 390px;
+    max-height: 150px;
+    min-height: 100px;
+    min-width: 250px;
+    border: 0px;
+    background-image: url('../images/index_images/button-2.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: 20px;
+    margin: 50px 0;
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    z-index: 3;
+    transition: 0.3s;
+}
+.withAut:hover{
+    background-image: url('../images/index_images/button-1.2.png');
+    transform: scale(0.9);
+}
